@@ -16,7 +16,7 @@ RUN python -c "import nltk; nltk.download('punkt', download_dir='/usr/local/nltk
 # ============================================================
 # Stage 2: Final application image
 # ============================================================
-FROM node:20-bookworm-slim AS app
+FROM node:22-bookworm-slim AS app
 
 # ------- System dependencies for Chromium (Puppeteer/WPPConnect) -------
 RUN apt-get update && apt-get install -y --no-install-recommends \
