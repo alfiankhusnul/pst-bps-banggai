@@ -4,9 +4,12 @@ node_modules/
 # Git
 .git/
 .gitignore
+.github/
+.gitattributes
 
 # Environment (passed via docker run -e or --env-file)
 .env
+.env.*
 
 # WhatsApp session (mounted as volume)
 tokens/
